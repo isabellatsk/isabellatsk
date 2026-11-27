@@ -12,7 +12,7 @@
   <br><br>
 </div>
 
-  [![My Skills](https://skillicons.dev/icons?i=js,typescript,react,next,postgres,prisma,mysql,postman,tailwind,azure,figma,html,css)](https://skillicons.dev)
+  [![My Skills](https://skillicons.dev/icons?i=js,typescript,react,next,vue,dotnet,postgres,prisma,mysql,postman,tailwind,azure,figma,html,css)](https://skillicons.dev)
 
 <div>
   <img src="./assets/gifs/link2.gif" alt="Link GIF" width="100">
