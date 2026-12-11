@@ -12,7 +12,7 @@
   <br><br>
 </div>
 
-  [![My Skills](https://skillicons.dev/icons?i=js,typescript,react,next,vue,dotnet,cs,postgres,prisma,mysql,docker,postman,tailwind,azure,figma,html,css)](https://skillicons.dev)
+  [![My Skills](https://skillicons.dev/icons?i=js,typescript,react,next,vue,dotnet,cs,postgres,prisma,mysql,docker,postman,tailwind,azure,figma,html,css,git,github,notion)](https://skillicons.dev)
 
 <div>
   <img src="./assets/gifs/link2.gif" alt="Link GIF" width="100">
@@ -22,4 +22,3 @@
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ysa.tsk)
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isabelladsantoss)
-[![Discord](https://img.shields.io/badge/Discord-0077B5?style=for-the-badge&logo=discord&logoColor=white)](https://www.discord.com/users/ysa.santos)
